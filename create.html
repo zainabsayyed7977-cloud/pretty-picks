@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Pin | Pretty Picks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="create-container">
+        <h1>Create Your Own Pin 🎀</h1>
+        <p>Share something pretty with the world!</p>
+
+        <form id="pinForm">
+            <label>Upload Your Picture</label>
+            <input type="file" id="pinImage" accept="image/*" required>
+            <img id="imagePreview" 
+     src="" 
+     alt="Image Preview"
+     style="display:none; width:200px; margin:15px auto; border-radius:15px;">
+
+            <label>Pin Title</label>
+            <input type="text" id="pinTitle"
+                   placeholder="Enter picture title..." required>
+                   <label>Pin Description</label>
+<textarea id="pinDescription"
+          placeholder="Write something about your picture..."
+          rows="4"></textarea>
+
+            
+<label for="pinCategory">Choose Category</label>
+
+<select id="pinCategory" name="pinCategory" required>
+    <option value="" disabled selected>Select a category</option>
+    <option value="Fashion">Fashion</option>
+    <option value="Flowers">Flowers</option>
+    <option value="Dream Rooms">Dream Rooms</option>
+    <option value="Makeup">Makeup</option>
+    <option value="Art">Art</option>
+    <option value="Aesthetic">Aesthetic</option>
+    <option value="Wallpapers">Wallpapers</option>
+    <option value="Nail Art">Nail Art</option>
+    <option value="Outfits">Outfits</option>
+    <option value="Hijab Styles">Hijab Styles</option>
+    <option value="Hairstyles">Hairstyles</option>
+    <option value="Jewelry">Jewelry</option>
+    <option value="Cute Quotes">Cute Quotes</option>
+    <option value="Cafe Aesthetic">Cafe Aesthetic</option>
+    <option value="Wedding Ideas">Wedding Ideas</option>
+    <option value="Birthday Ideas">Birthday Ideas</option>
+    <option value="Home Decor">Home Decor</option>
+    <option value="Travel">Travel</option>
+    <option value="Photography">Photography</option>
+    <option value="Food">Food</option>
+    <option value="Kawaii">Kawaii</option>
+    <option value="Luxury Lifestyle">Luxury Lifestyle</option>
+    <option value="Minimalist">Minimalist</option>
+</select>
+
+            <button type="submit">Publish Pin 💗</button>
+        </form>
+
+        <a href="home.html">← Back to Home</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

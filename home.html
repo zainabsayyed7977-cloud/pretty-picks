@@ -1,0 +1,135 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pretty Picks | Home 🎀</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="home-page">
+    <!-- NAVBAR -->
+     <a href="create.html" class="create-btn">＋ Create Pin</a>
+    <header class="home-navbar">
+
+        <h1>🎀 Pretty Picks</h1>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="#categories">Explore</a>
+            <a href="#gallery">Discover</a>
+            <a href="saved.html">Saved ♡</a>
+        </nav>
+
+        <input type="text" id="search"
+        placeholder="Search your inspiration...">
+
+        <div class="profile">♡</div>
+
+    </header>
+
+
+    <!-- WELCOME SECTION -->
+    <section class="home-welcome">
+
+        <h2>Welcome to your pretty world! 🌷</h2>
+
+        <p>Discover beautiful ideas, save your favourites
+        and create your own aesthetic world.</p>
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+    <section class="categories" id="categories">
+
+        <h2>Explore Categories ♡</h2>
+
+        <div class="category-list">
+<div class="gallery" id="pinGallery"></div>
+          
+<button onclick="filterPins('Aesthetic')">Aesthetic</button>
+<button onclick="filterPins('Wallpapers')">Wallpapers</button>
+<button onclick="filterPins('Nail Art')">Nail Art</button>
+<button onclick="filterPins('Outfits')">Outfits</button>
+<button onclick="filterPins('Hijab Styles')">Hijab Styles</button>
+<button onclick="filterPins('Hairstyles')">Hairstyles</button>
+<button onclick="filterPins('Jewelry')">Jewelry</button>
+<button onclick="filterPins('Cute Quotes')">Cute Quotes</button>
+<button onclick="filterPins('Cafe Aesthetic')">Cafe Aesthetic</button>
+<button onclick="filterPins('Wedding Ideas')">Wedding Ideas</button>
+<button onclick="filterPins('Birthday Ideas')">Birthday Ideas</button>
+<button onclick="filterPins('Home Decor')">Home Decor</button>
+<button onclick="filterPins('Travel')">Travel</button>
+<button onclick="filterPins('Photography')">Photography</button>
+<button onclick="filterPins('Food')">Food</button>
+<button onclick="filterPins('Kawaii')">Kawaii</button>
+<button onclick="filterPins('Luxury Lifestyle')">Luxury Lifestyle</button>
+<button onclick="filterPins('Minimalist')">Minimalist</button>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- IMAGE GALLERY -->
+    <main class="gallery" id="gallery">
+
+        <div class="pin" data-category="flowers">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600" alt="Flowers">
+            <h3>Blooming Beauty 🌷</h3>
+            <button onclick="savePin(this)">♡ Save</button>
+            <button onclick="likePin(this)">♡ Like</button>
+        </div>
+
+        <div class="pin" data-category="fashion">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600" alt="Fashion">
+            <h3>Fashion Inspiration 🎀</h3>
+            <button onclick="savePin(this)">♡ Save</button>
+            <button onclick="likePin(this)">♡ Like</button>
+        </div>
+
+        <div class="pin" data-category="rooms">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600" alt="Room">
+            <h3>Dreamy Bedroom 🦢</h3>
+            <button onclick="savePin(this)">♡ Save</button>
+            <button onclick="likePin(this)">♡ Like</button>
+        </div>
+
+        <div class="pin" data-category="makeup">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600" alt="Makeup">
+            <h3>Makeup Ideas 💄</h3>
+            <button onclick="savePin(this)">♡ Save</button>
+            <button onclick="likePin(this)">♡ Like</button>
+        </div>
+
+        <div class="pin" data-category="art">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600" alt="Art">
+            <h3>Creative World 🎨</h3>
+            <button onclick="savePin(this)">♡ Save</button>
+            <button onclick="likePin(this)">♡ Like</button>
+        </div>
+
+        <div class="pin" data-category="fashion">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600" alt="Outfit">
+            <h3>Outfit Collection ♡</h3>
+            <button onclick="savePin(this)">♡ Save</button>
+            <button onclick="likePin(this)">♡ Like</button>
+        </div>
+
+    </main>
+
+
+    <footer id="saved">
+        <h2>Pretty Picks ♡</h2>
+        <p>Collect moments. Create memories. Stay pretty.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

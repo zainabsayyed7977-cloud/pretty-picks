@@ -1,0 +1,775 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fff0f5;
+    font-family: 'Segoe UI', sans-serif;
+    color: #713d54;
+}
+
+header {
+    background: #ffc1d6;
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 12px #e7a8c1;
+}
+
+header h1 {
+    color: #a33c69;
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #713d54;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+header input {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 25px;
+    outline: none;
+    background: white;
+    width: 230px;
+}
+
+.welcome {
+    text-align: center;
+    padding: 45px 15px;
+}
+
+.welcome h2 {
+    font-size: 30px;
+    color: #c05282;
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    color: #916078;
+}
+
+.gallery {
+    columns: 4 220px;
+    column-gap: 20px;
+    padding: 20px 5%;
+}
+
+.pin {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 22px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    padding-bottom: 15px;
+    box-shadow: 0 4px 12px #e8b4c8;
+    break-inside: avoid;
+    transition: transform 0.3s;
+}
+
+.pin:hover {
+    transform: translateY(-5px);
+}
+
+.pin img {
+    width: 100%;
+    display: block;
+    border-radius: 18px;
+        transition: transform 0.4s ease;
+}
+
+.pin:hover img {
+    transform: scale(1.06);
+
+}
+
+.pin h3 {
+    padding: 13px;
+    color: #a33c69;
+}
+
+.pin button {
+    margin-left: 13px;
+    padding: 9px 18px;
+    border: none;
+    border-radius: 20px;
+    background: #ffb6cf;
+    color: #813d5c;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.pin button:hover {
+    background: #f48bb3;
+}
+
+
+/* LOGIN PAGE */
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffe4ee, #f8b9d0, #fff0f5);
+}
+
+.login-container {
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+}
+
+.login-container h1 {
+    color: #a33c69;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.login-container > p {
+    margin-bottom: 25px;
+    color: #92516c;
+}
+
+.login-box {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px #d98ba9;
+}
+
+.login-box h2 {
+    color: #b34d7c;
+    margin-bottom: 25px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #f2b7ce;
+    border-radius: 12px;
+    outline: none;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 14px;
+    background: #e98caf;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.login-box p {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.login-box a {
+    color: #c34f83;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+
+
+
+/* PRETTY PICKS ANIMATIONS */
+
+.login-container {
+    animation: fadeIn 1.2s ease;
+}
+
+.login-box {
+    animation: popUp 0.8s ease;
+    transition: transform 0.3s ease;
+}
+
+.login-box:hover {
+    transform: translateY(-5px);
+}
+
+.login-container h1 {
+    animation: slideDown 1s ease;
+}
+
+.login-container > p {
+    animation: fadeIn 2s ease;
+}
+
+/* FADE ANIMATION */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* POP UP ANIMATION */
+
+@keyframes popUp {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* SLIDE DOWN */
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* BUTTON ANIMATION */
+
+.login-box button {
+    transition: all 0.3s ease;
+}
+
+.login-box button:hover {
+    transform: scale(1.04);
+    background: #d96f9a;
+}
+
+
+
+.floating-hearts span {
+    position: absolute;
+    bottom: -60px;
+    color: #e98caf;
+    font-size: 35px;
+    opacity: 0;
+    animation: floatUp 7s linear infinite;
+}
+
+.floating-hearts span:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.floating-hearts span:nth-child(2) {
+    left: 25%;
+    animation-delay: 1s;
+}
+
+.floating-hearts span:nth-child(3) {
+    left: 45%;
+    animation-delay: 2s;
+}
+
+.floating-hearts span:nth-child(4) {
+    left: 65%;
+    animation-delay: 3s;
+}
+
+.floating-hearts span:nth-child(5) {
+    left: 80%;
+    animation-delay: 4s;
+}
+
+.floating-hearts span:nth-child(6) {
+    left: 92%;
+    animation-delay: 5s;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    20% {
+        opacity: 0.7;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+
+
+/* ===== PRETTY PICKS HOMEPAGE ===== */
+
+.home-page {
+    background: #fff5f8;
+    color: #713d54;
+}
+
+/* NAVIGATION */
+
+.home-navbar {
+    background: #ffc1d6;
+    padding: 18px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.home-navbar h1 {
+    color: #a33c69;
+    font-size: 27px;
+}
+
+.home-navbar nav {
+    display: flex;
+    gap: 22px;
+}
+
+.home-navbar nav a {
+    color: #713d54;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.home-navbar nav a:hover {
+    color: white;
+}
+
+.home-navbar input {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 25px;
+    outline: none;
+    width: 230px;
+}
+
+.profile {
+    background: white;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    color: #c05282;
+}
+
+/* WELCOME */
+
+.home-welcome {
+    text-align: center;
+    padding: 50px 15px 35px;
+}
+
+.home-welcome h2 {
+    color: #bd5480;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.home-welcome p {
+    color: #916078;
+}
+
+/* CATEGORIES */
+
+.categories {
+    padding: 15px 5%;
+}
+
+.categories h2 {
+    color: #a33c69;
+    margin-bottom: 18px;
+}
+
+.category-list {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.category-list button {
+    padding: 12px 20px;
+    background: #ffd5e3;
+    border: none;
+    border-radius: 25px;
+    color: #8c4262;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.category-list button:hover {
+    background: #e98caf;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* PINTEREST GALLERY */
+
+.home-page .gallery {
+    columns: 4 220px;
+    column-gap: 20px;
+    padding: 25px 5%;
+}
+
+.home-page .pin {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 22px;
+    background: white;
+    border-radius: 18px;
+    
+.pin {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 22px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    padding-bottom: 15px;
+    box-shadow: 0 4px 12px #e8b4c8;
+    break-inside: avoid;
+    transition: transform 0.3s;
+}
+
+.pin:hover {
+    transform: translateY(-5px);
+}
+
+.pin img {
+    width: 100%;
+    display: block;
+    border-radius: 18px;
+    transition: transform 0.4s ease;
+}
+
+.pin:hover img {
+    transform: scale(1.06);
+}
+
+.pin {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 22px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    padding-bottom: 15px;
+    box-shadow: 0 4px 12px #e8b4c8;
+    break-inside: avoid;
+    transition: transform 0.3s;
+}
+
+.pin:hover {
+    transform: translateY(-5px);
+}
+
+.pin img {
+    width: 100%;
+    display: block;
+    border-radius: 18px;
+    transition: transform 0.4s ease;
+}
+
+.pin:hover img {
+    transform: scale(1.06);
+}
+
+.pin {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 22px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    padding-bottom: 15px;
+    box-shadow: 0 4px 12px #e8b4c8;
+    break-inside: avoid;
+    transition: transform 0.3s;
+}
+
+.pin:hover {
+    transform: translateY(-5px);
+}
+
+.pin img {
+    width: 100%;
+    display: block;
+    border-radius: 18px;
+    transition: transform 0.4s ease;
+}
+
+.pin:hover img {
+    transform: scale(1.06);
+}
+
+.pin {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 22px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    padding-bottom: 15px;
+    box-shadow: 0 4px 12px #e8b4c8;
+    break-inside: avoid;
+    transition: transform 0.3s;
+}
+
+.pin:hover {
+    transform: translateY(-5px);
+}
+
+.pin img {
+    width: 100%;
+    display: block;
+    border-radius: 18px;
+    transition: transform 0.4s ease;
+}
+
+.pin:hover img {
+    transform: scale(1.06);
+}
+
+.home-page .pin button {
+    margin-left: 10px;
+    margin-bottom: 5px;
+    padding: 9px 13px;
+    background: #ffd0e0;
+    color: #8c4262;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.home-page .pin button:hover {
+    background: #e98caf;
+    color: white;
+}
+
+/* FOOTER */
+
+.home-page footer {
+    background: #ffc1d6;
+    padding: 30px;
+    text-align: center;
+    color: #8c4262;
+}
+
+@media (max-width: 600px) {
+    .home-navbar {
+        justify-content: center;
+    }
+
+    .home-navbar nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .home-welcome h2 {
+        font-size: 24px;
+    }
+}
+
+.create-btn {
+    background: #ff5c9a;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.create-btn:hover {
+    background: #e84383;
+    transform: scale(1.05);
+}
+
+
+/* CREATE PIN PAGE */
+
+.create-container {
+    width: 90%;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 5px 25px rgba(255, 92, 154, 0.15);
+    text-align: center;
+}
+
+.create-container h1 {
+    color: #e84383;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.create-container p {
+    color: #999;
+    margin-bottom: 30px;
+}
+
+.create-container form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 12px;
+}
+
+.create-container label {
+    color: #d63384;
+    font-weight: bold;
+}
+
+.create-container input,
+.create-container select {
+    padding: 13px;
+    border: 1px solid #ffc1d6;
+    border-radius: 12px;
+    outline: none;
+    background: #fff8fb;
+    font-size: 14px;
+}
+
+.create-container input:focus,
+.create-container select:focus {
+    border-color: #ff5c9a;
+}
+
+.create-container button {
+    margin-top: 15px;
+    padding: 14px;
+    border: none;
+    border-radius: 25px;
+    background: #ff5c9a;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.create-container button:hover {
+    background: #e84383;
+    transform: scale(1.03);
+}
+
+.create-container a {
+    display: inline-block;
+    margin-top: 25px;
+    color: #e84383;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+body:has(.create-container) {
+    background: #fff0f5;
+}
+.pin-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    display: block;
+}
+
+.create-container select {
+    position: relative;
+    z-index: 10;
+    pointer-events: auto;
+    cursor: pointer;
+    width: 100%;
+    min-height: 45px;
+    background-color: white;
+    color: #333;
+}
+
+
+/* PINTEREST HOVER EFFECT */
+
+.pin,
+.pin-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.pin img,
+.pin-card img {
+    width: 100%;
+    display: block;
+    border-radius: 18px;
+    transition: transform 0.4s ease;
+}
+
+.pin:hover img,
+.pin-card:hover img {
+    transform: scale(1.06);
+}
+
+.pin:hover,
+.pin-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(232, 67, 131, 0.2);
+}
+
+/* PINK SAVE BUTTON */
+
+.pin button,
+.pin-card button {
+    background: #ff4f91;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 9px 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.pin button:hover,
+.pin-card button:hover {
+    background: #d63375;
+    transform: scale(1.05);
+}
+
+.pin img,
+.pin-card img {
+    transition: transform 0.4s ease !important;
+}
+
+.pin:hover img,
+.pin-card:hover img {
+    transform: scale(1.08) !important;
+}

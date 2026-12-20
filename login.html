@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pretty Picks | Welcome</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+
+<div class="floating-hearts">
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+</div>
+
+
+    <div class="login-container">
+
+        <h1>🎀 Pretty Picks</h1>
+        <p>Your little world of inspiration ♡</p>
+
+        <!-- LOGIN FORM -->
+        <div class="login-box" id="loginBox">
+
+            <h2>Welcome Back!</h2>
+
+            <form onsubmit="loginUser(event)">
+
+                <input type="email" id="loginEmail"
+                placeholder="Enter your email" required>
+
+                <input type="password" id="loginPassword"
+                placeholder="Enter your password" required>
+
+                <button type="submit">Login</button>
+
+            </form>
+
+            <p>Don't have an account?
+                <a href="#" onclick="showSignup(event)">Sign Up</a>
+            </p>
+
+        </div>
+
+        <!-- SIGNUP FORM -->
+        <div class="login-box" id="signupBox" style="display:none;">
+
+            <h2>Create Account ♡</h2>
+
+            <form onsubmit="signupUser(event)">
+
+                <input type="text" id="fullName"
+                placeholder="Full Name" required>
+
+                <input type="email" id="signupEmail"
+                placeholder="Email Address" required>
+
+                <input type="password" id="signupPassword"
+                placeholder="Create Password" required>
+
+                <input type="password" id="confirmPassword"
+                placeholder="Confirm Password" required>
+
+                <button type="submit">Create Account</button>
+
+            </form>
+
+            <p>Already have an account?
+                <a href="#" onclick="showLogin(event)">Login</a>
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
